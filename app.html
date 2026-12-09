@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>فاتورتي — فاتورة ضريبية مبسطة</title>
+<meta name="description" content="فاتورة ضريبية مبسطة: بنود، ضريبة ١٤٪، ترقيم تلقائي، طباعة، وتقرير ضريبة شهري. شغال من غير نت.">
+<meta name="theme-color" content="#6b2f13">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEcklEQVR4nO3dPXITSwCF0ZGLlAyKLeH9EEGMI/aDt0TZGQuAgBJljCXPT/d099xzcqwpdL9pSdbjnabOvPv4+Vfra6Cex/u7U+treKrpxRg709Q2it0f2Oi5Zu8Ydnsww2eJvUKo/iCGzxa1Q6j2ww2fkmqFUPyHGj41lQ7hpuQPM35qK72xIjUZPi2UOA02nwDGTysltrcpAOOnta0bXB2A8dOLLVtcFYDx05u1m1wcgPHTqzXbXBSA8dO7pRudHYDxM4olW50VgPEzmrmbfTUA42dUc7Zb9KsQMJqrAbj7M7rXNnwxAOPnKK5t2Usgor0YgLs/R3Np004Aov0XgLs/R/XStp0ARPsnAHd/ju75xp0ARPsbgLs/KZ5u3QlANAEQ7WaavPwhz3nzTgCiCYBoAiCaAIh28gaYZE4AogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBob1pfwBE8fP/a5HHf335p8rhH4r8J3qDV8J8TwnpeAq3Uy/inqa9rGY0AVuhxcD1e0wgEQDQBLNTznbbna+uVAIgmAKIJgGgCIJoAiOarEDtY+5tan+rU5wSobMvXFHzFoT4BVFRiwCKoSwBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRAtCG/Depbkpe1/LsZ8XtLQwVg+H07Pz8jhTBEAIY/lpFC6P49gPGPa4TnrvsAoKauAxjhDnJNiev3d1BX1wEcwZYB9D6eI+j2n0f35B9Lr2+InQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBtiH8VYnQ/Pr1d9ec+fPtZ+Ep4zglQ2drxb/2zzCOAikoMWAR1CYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgAqKvFlNl+Iq0sAlW0ZsPHX5+vQOzDkfjkBiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGjdBvD+9kvrS6CQnp/LbgOAPXQdQM93Dubp/TnsOgCorfsAer+DcNkIz93p3cfPv1pfxFwP37+2vgRmGGH4Z0MFcCaEPo00/LMhA4BSun8PADUJgGgCIJoAiCYAot083t+dWl8EtPB4f3dyAhBNAEQTANEEQLSbafrzZqD1hcCezpt3AhBNAET7G4CXQaR4unUnANH+CcApwNE937gTgGj/BeAU4Khe2rYTgGgvBuAU4GgubdoJQLSLATgFOIprW756AoiA0b22YS+BiPZqAE4BRjVnu7NOABEwmrmbnf0SSASMYslWF70HEAG9W7rRxW+CRUCv1mxz1adAIqA3aze5+mNQEdCLLVvc9HsAEdDa1g1u/kWYCGilxPaKjtf/bYY9lLzpFv0qhNOA2kpvrNpgnQaUVOvmWv2OLQS2qP2qYreXLEJgib1eTu/+ml0IXLP3+8imb1rFwDS1/fCku09tRHFsvX1S+BvnjC2EXXPRjAAAAABJRU5ErkJggg==" sizes="192x192">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEcklEQVR4nO3dPXITSwCF0ZGLlAyKLeH9EEGMI/aDt0TZGQuAgBJljCXPT/d099xzcqwpdL9pSdbjnabOvPv4+Vfra6Cex/u7U+treKrpxRg709Q2it0f2Oi5Zu8Ydnsww2eJvUKo/iCGzxa1Q6j2ww2fkmqFUPyHGj41lQ7hpuQPM35qK72xIjUZPi2UOA02nwDGTysltrcpAOOnta0bXB2A8dOLLVtcFYDx05u1m1wcgPHTqzXbXBSA8dO7pRudHYDxM4olW50VgPEzmrmbfTUA42dUc7Zb9KsQMJqrAbj7M7rXNnwxAOPnKK5t2Usgor0YgLs/R3Np004Aov0XgLs/R/XStp0ARPsnAHd/ju75xp0ARPsbgLs/KZ5u3QlANAEQ7WaavPwhz3nzTgCiCYBoAiCaAIh28gaYZE4AogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBob1pfwBE8fP/a5HHf335p8rhH4r8J3qDV8J8TwnpeAq3Uy/inqa9rGY0AVuhxcD1e0wgEQDQBLNTznbbna+uVAIgmAKIJgGgCIJoAiOarEDtY+5tan+rU5wSobMvXFHzFoT4BVFRiwCKoSwBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRAtCG/Depbkpe1/LsZ8XtLQwVg+H07Pz8jhTBEAIY/lpFC6P49gPGPa4TnrvsAoKauAxjhDnJNiev3d1BX1wEcwZYB9D6eI+j2n0f35B9Lr2+InQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBtiH8VYnQ/Pr1d9ec+fPtZ+Ep4zglQ2drxb/2zzCOAikoMWAR1CYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgAqKvFlNl+Iq0sAlW0ZsPHX5+vQOzDkfjkBiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGjdBvD+9kvrS6CQnp/LbgOAPXQdQM93Dubp/TnsOgCorfsAer+DcNkIz93p3cfPv1pfxFwP37+2vgRmGGH4Z0MFcCaEPo00/LMhA4BSun8PADUJgGgCIJoAiCYAot083t+dWl8EtPB4f3dyAhBNAEQTANEEQLSbafrzZqD1hcCezpt3AhBNAET7G4CXQaR4unUnANH+CcApwNE937gTgGj/BeAU4Khe2rYTgGgvBuAU4GgubdoJQLSLATgFOIprW756AoiA0b22YS+BiPZqAE4BRjVnu7NOABEwmrmbnf0SSASMYslWF70HEAG9W7rRxW+CRUCv1mxz1adAIqA3aze5+mNQEdCLLVvc9HsAEdDa1g1u/kWYCGilxPaKjtf/bYY9lLzpFv0qhNOA2kpvrNpgnQaUVOvmWv2OLQS2qP2qYreXLEJgib1eTu/+ml0IXLP3+8imb1rFwDS1/fCku09tRHFsvX1S+BvnjC2EXXPRjAAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="فاتورتي">
+<style>
+
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;
+  background:#eef2f7;color:#101c2b;font-size:17px;line-height:1.5;
+  padding-bottom:86px;overscroll-behavior-y:contain;
+}
+header.top{
+  position:sticky;top:0;z-index:20;background:#6b2f13;color:#fff;
+  padding:calc(10px + env(safe-area-inset-top)) 14px 10px;display:flex;align-items:center;gap:10px;
+  box-shadow:0 2px 10px rgba(0,0,0,.16)
+}
+header.top h1{font-size:19px;margin:0;font-weight:800;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.top .sub{font-size:12px;opacity:.88;font-weight:500;display:block;margin-top:2px}
+.iconbtn{background:rgba(255,255,255,.16);border:0;color:#fff;width:42px;height:42px;border-radius:12px;font-size:19px;display:flex;align-items:center;justify-content:center}
+.iconbtn:active{background:rgba(255,255,255,.3)}
+main{padding:12px 12px 8px;max-width:640px;margin:0 auto}
+.card{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px rgba(16,28,43,.08)}
+h2{font-size:17px;margin:0 0 10px;font-weight:800}
+h3{font-size:15px;margin:0 0 6px;font-weight:700}
+.muted{color:#5c6b7a;font-size:14px}
+.row{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+.grow{flex:1;min-width:0}
+.big{font-size:24px;font-weight:800;letter-spacing:-.5px}
+.blue{color:#6b2f13}.red{color:#c0392b}.amber{color:#a9720b}.green{color:#0f6b4f}
+button{font-family:inherit}
+.btn{border:0;border-radius:14px;background:#6b2f13;color:#fff;font-size:17px;font-weight:700;padding:14px 18px;min-height:52px;width:100%;display:block}
+.btn:active{transform:scale(.985);filter:brightness(.95)}
+.btn.sec{background:#e3ecf5;color:#6b2f13}
+.btn.acc{background:#e8730c}
+.btn.warn{background:#c0392b}
+.btn.ghost{background:#fff;color:#6b2f13;border:2px solid #cfdcea}
+.btn.sm{min-height:42px;padding:8px 12px;font-size:15px;width:auto;border-radius:11px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{background:#fff;border-radius:14px;padding:11px 8px;text-align:center;box-shadow:0 1px 3px rgba(16,28,43,.07)}
+.stat b{display:block;font-size:21px;font-weight:800;line-height:1.2}
+.stat span{font-size:12.5px;color:#5c6b7a}
+.job{background:#fff;border-radius:14px;padding:12px 13px;margin-bottom:9px;box-shadow:0 1px 3px rgba(16,28,43,.07)}
+.job:active{background:#f6f9fc}
+.job .nm{font-weight:800;font-size:16px}
+.pill{font-size:12px;font-weight:800;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.pill.open{background:#fdf0dd;color:#a9720b}
+.pill.ready{background:#e2f4ea;color:#0f6b4f}
+.pill.delivered{background:#e6ebf1;color:#5c6b7a}
+.pill.canceled{background:#fbe4e1;color:#c0392b}
+.chips{display:flex;flex-wrap:wrap;gap:7px;padding:2px 0 10px}
+.chip{background:#fff;border:1.5px solid #d7e2ee;color:#3b4b5c;border-radius:20px;padding:8px 14px;font-size:14px;font-weight:700;white-space:nowrap}
+.chip.on{background:#6b2f13;border-color:#6b2f13;color:#fff}
+.search{width:100%;border:1.5px solid #d7e2ee;border-radius:13px;padding:13px 14px;font-size:16px;font-family:inherit;background:#fff;margin-bottom:10px}
+input,select,textarea{font-family:inherit}
+.field{margin-bottom:11px}
+.field label{display:block;font-size:14px;font-weight:700;margin-bottom:5px;color:#3b4b5c}
+.field input,.field select,.field textarea{
+  width:100%;border:1.5px solid #d7e2ee;border-radius:12px;padding:13px 12px;font-size:17px;background:#fff;color:#101c2b
+}
+.field input:focus,.field textarea:focus{outline:2px solid #6b2f13;border-color:#6b2f13}
+.field .hint{font-size:12.5px;color:#7b8896;margin-top:4px}
+nav.tabs{
+  position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;display:flex;
+  border-top:1px solid #dde6ef;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -2px 12px rgba(16,28,43,.06)
+}
+nav.tabs button{flex:1;background:none;border:0;padding:9px 2px 10px;font-size:11.5px;color:#7b8896;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:3px}
+nav.tabs button .ic{font-size:21px;line-height:1}
+nav.tabs button.on{color:#6b2f13}
+nav.tabs button.on .ic{transform:translateY(-1px)}
+#sheetWrap{position:fixed;inset:0;z-index:60;display:none}
+#sheetWrap.on{display:block}
+#sheetWrap .bd{position:absolute;inset:0;background:rgba(9,18,29,.5)}
+#sheetWrap .sh{position:absolute;left:0;right:0;bottom:0;background:#f4f7fb;border-radius:20px 20px 0 0;max-height:92vh;overflow-y:auto;padding:8px 14px calc(18px + env(safe-area-inset-bottom));animation:up .18s ease-out}
+@keyframes up{from{transform:translateY(30px);opacity:.6}to{transform:translateY(0);opacity:1}}
+.sh .bar{width:44px;height:5px;border-radius:5px;background:#cdd8e4;margin:4px auto 12px}
+#toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#101c2b;color:#fff;padding:11px 18px;border-radius:24px;font-size:14.5px;font-weight:700;z-index:90;opacity:0;pointer-events:none;transition:opacity .2s;max-width:88%;text-align:center}
+#toast.on{opacity:.96}
+.lock{background:#fff8ec;border:1.5px dashed #e8a33d;border-radius:14px;padding:12px 13px;font-size:14.5px}
+.kv{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #eef3f8;font-size:15px}
+.kv:last-child{border:0}
+.kv span:first-child{color:#5c6b7a}
+.kv b{font-weight:800}
+table.rep{width:100%;border-collapse:collapse;font-size:14.5px}
+table.rep th,table.rep td{padding:8px 6px;text-align:right;border-bottom:1px solid #eef3f8}
+table.rep th{color:#5c6b7a;font-size:13px;font-weight:700}
+#printArea{display:none}
+@media print{
+  body>*{display:none!important}
+  body>#printArea{display:block!important;padding:10px;font-size:14px}
+  @page{margin:12mm}
+}
+@media(min-width:560px){.grid2{grid-template-columns:1fr 1fr 1fr 1fr}}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="grow">
+    <h1 id="shopName">فاتورتي</h1>
+    <span class="sub" id="topSub"></span>
+  </div>
+  <button class="iconbtn" onclick="openInstall()" aria-label="تثبيت">⬇️</button>
+  <button class="iconbtn" onclick="setTab('settings')" aria-label="الإعدادات">⚙️</button>
+</header>
+
+<main id="view"></main>
+
+<nav class="tabs">
+  <button data-t="home" onclick="setTab('home')" class="on"><span class="ic">🏠</span>الرئيسية</button>
+  <button data-t="invoices" onclick="setTab('invoices')"><span class="ic">🧾</span>الفواتير</button>
+  <button data-t="report" onclick="setTab('report')"><span class="ic">📊</span>التقرير</button>
+  <button data-t="settings" onclick="setTab('settings')"><span class="ic">⚙️</span>الإعدادات</button>
+</nav>
+
+<div id="sheetWrap" onclick="if(event.target.id==='sheetWrap'||event.target.className==='bd')closeSheet()">
+  <div class="bd"></div>
+  <div class="sh" id="sheetBody"></div>
+</div>
+<div id="toast"></div>
+<div id="printArea"></div>
+
+<script>
+var SECRET='FATOURA-EG-2026-5c9e4a72';
+function sha256Bytes(bytes){
+  var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+  0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+  0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+  0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+  0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+  0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+  0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+  0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  var H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  var l=bytes.length, withOne=l+1, padTo=Math.ceil((withOne+8)/64)*64;
+  var m=new Uint8Array(padTo); m.set(bytes); m[l]=0x80;
+  var bitLen=l*8, hi=Math.floor(bitLen/4294967296), lo=bitLen>>>0;
+  m[padTo-8]=(hi>>>24)&255; m[padTo-7]=(hi>>>16)&255; m[padTo-6]=(hi>>>8)&255; m[padTo-5]=hi&255;
+  m[padTo-4]=(lo>>>24)&255; m[padTo-3]=(lo>>>16)&255; m[padTo-2]=(lo>>>8)&255; m[padTo-1]=lo&255;
+  var w=new Array(64);
+  for(var off=0; off<padTo; off+=64){
+    for(var i=0;i<16;i++) w[i]=((m[off+i*4]<<24)|(m[off+i*4+1]<<16)|(m[off+i*4+2]<<8)|m[off+i*4+3])|0;
+    for(i=16;i<64;i++){
+      var s0=(rotr(w[i-15],7)^rotr(w[i-15],18)^(w[i-15]>>>3));
+      var s1=(rotr(w[i-2],17)^rotr(w[i-2],19)^(w[i-2]>>>10));
+      w[i]=(w[i-16]+s0+w[i-7]+s1)|0;
+    }
+    var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
+    for(i=0;i<64;i++){
+      var S1=rotr(e,6)^rotr(e,11)^rotr(e,25);
+      var ch=(e&f)^((~e)&g);
+      var t1=(h+S1+ch+K[i]+w[i])|0;
+      var S0=rotr(a,2)^rotr(a,13)^rotr(a,22);
+      var mj=(a&b)^(a&c)^(b&c);
+      var t2=(S0+mj)|0;
+      h=g; g=f; f=e; e=(d+t1)|0; d=c; c=b; b=a; a=(t1+t2)|0;
+    }
+    H[0]=(H[0]+a)|0;H[1]=(H[1]+b)|0;H[2]=(H[2]+c)|0;H[3]=(H[3]+d)|0;
+    H[4]=(H[4]+e)|0;H[5]=(H[5]+f)|0;H[6]=(H[6]+g)|0;H[7]=(H[7]+h)|0;
+  }
+  var out=new Uint8Array(32);
+  for(i=0;i<8;i++){ out[i*4]=(H[i]>>>24)&255; out[i*4+1]=(H[i]>>>16)&255; out[i*4+2]=(H[i]>>>8)&255; out[i*4+3]=H[i]&255; }
+  return out;
+}
+function rotr(x,n){ return (x>>>n)|(x<<(32-n)) }
+function utf8(str){
+  var out=[],i,c;
+  for(i=0;i<str.length;i++){
+    c=str.charCodeAt(i);
+    if(c<128) out.push(c);
+    else if(c<2048){ out.push(192|(c>>6),128|(c&63)); }
+    else { out.push(224|(c>>12),128|((c>>6)&63),128|(c&63)); }
+  }
+  return new Uint8Array(out);
+}
+function hmacSha256(keyStr,msgStr){
+  var key=utf8(keyStr), msg=utf8(msgStr);
+  if(key.length>64) key=sha256Bytes(key);
+  var ip=new Uint8Array(64), op=new Uint8Array(64);
+  for(var i=0;i<64;i++){ var k=i<key.length?key[i]:0; ip[i]=k^0x36; op[i]=k^0x5c; }
+  var inner=new Uint8Array(64+msg.length); inner.set(ip); inner.set(msg,64);
+  var ih=sha256Bytes(inner);
+  var outer=new Uint8Array(64+32); outer.set(op); outer.set(ih,64);
+  return sha256Bytes(outer);
+}
+function codeFor(i){
+  var h=hmacSha256(SECRET,'fatoura-full-'+i), s='';
+  for(var k=0;k<12;k++) s+=String(h[k]%10);
+  return s;
+}
+function digitsOnly(s){
+  var map={'٠':'0','١':'1','٢':'2','٣':'3','٤':'4','٥':'5','٦':'6','٧':'7','٨':'8','٩':'9','۰':'0','۱':'1','۲':'2','۳':'3','۴':'4','۵':'5','۶':'6','۷':'7','۸':'8','۹':'9'};
+  return String(s||'').replace(/[٠-٩۰-۹]/g,function(d){return map[d]||''}).replace(/[^0-9]/g,'');
+}
+function prettyCode(c){ return c.slice(0,4)+'-'+c.slice(4,8)+'-'+c.slice(8,12) }
+function checkCode(input){
+  var c=digitsOnly(input);
+  if(c.length!==12) return false;
+  for(var i=1;i<=500;i++){ if(codeFor(i)===c) return true }
+  return false;
+}
+
+
+/* ================== البيانات ================== */
+var K='fatoura.v1';
+var VAT=0.14, FREE_LIMIT=10;
+var MONTHS=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+function blank(){ return {shop:'',taxId:'',addr:'',phone:'',invoices:[],counter:1,lic:{on:false,code:''}} }
+var db=blank();
+function load(){ try{ var r=localStorage.getItem(K); if(r){ var d=JSON.parse(r); if(d&&d.invoices) db=d } }catch(e){} }
+function save(){ try{ localStorage.setItem(K,JSON.stringify(db)) }catch(e){ toast('مش قادر يحفظ — مساحة الموبايل مليانة') } }
+function uid(){ return 'v'+Date.now().toString(36)+Math.random().toString(36).slice(2,6) }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c] }) }
+function num(v){ var n=parseFloat(String(v==null?'':v).replace(/[^0-9.\-]/g,'')); return isNaN(n)?0:n }
+function sh(n){ return Math.round(num(n)).toLocaleString('en-US') }
+function money(n){ return sh(n)+' ج.م' }
+function money2(n){ return (Math.round(num(n)*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+' ج.م' }
+function fmtDate(ts){ if(!ts) return '—'; var d=new Date(ts); return d.getDate()+' '+MONTHS[d.getMonth()]+' '+d.getFullYear() }
+function fmtShort(ts){ if(!ts) return '—'; var d=new Date(ts); return d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear() }
+function startOfDay(ts){ var d=new Date(ts); d.setHours(0,0,0,0); return d.getTime() }
+function monthRange(ts){ var d=new Date(ts||Date.now()); return [new Date(d.getFullYear(),d.getMonth(),1).getTime(), new Date(d.getFullYear(),d.getMonth()+1,1).getTime()-1] }
+function inR(ts,r){ return ts>=r[0]&&ts<=r[1] }
+
+/* ================== حسابات الفاتورة ================== */
+function lineTotal(l){ return num(l.qty)*num(l.price) }
+function invSub(inv){ return (inv.lines||[]).reduce(function(s,l){ return s+lineTotal(l) },0) }
+function invDisc(inv){ return Math.max(0, num(inv.disc)) }
+function invBase(inv){ return Math.max(0, invSub(inv)-invDisc(inv)) }
+function invVat(inv){ return invBase(inv)*(num(inv.vatRate)||0) }
+function invTotal(inv){ return invBase(inv)+invVat(inv) }
+function invProfit(inv){ return invBase(inv)-(inv.lines||[]).reduce(function(s,l){ return s+num(l.qty)*num(l.cost) },0) }
+function find(id){ for(var i=0;i<db.invoices.length;i++){ if(db.invoices[i].id===id) return db.invoices[i] } return null }
+function sortedInvoices(){ return db.invoices.slice().sort(function(a,b){ return b.at-a.at }) }
+function invInRange(r){ return db.invoices.filter(function(v){ return inR(v.at,r) }) }
+function sumTotal(list){ return list.reduce(function(s,v){ return s+invTotal(v) },0) }
+function sumVat(list){ return list.reduce(function(s,v){ return s+invVat(v) },0) }
+function sumBase(list){ return list.reduce(function(s,v){ return s+invBase(v) },0) }
+function full(){ return !!(db.lic&&db.lic.on) }
+function nextNo(){ return 'INV-'+(new Date().getFullYear())+'-'+String(db.counter||1).padStart(3,'0') }
+
+/* ================== واجهة عامة ================== */
+function toast(m){ if(window.__silent) return; var t=document.getElementById('toast'); if(!t) return; t.textContent=m; t.className='on'; clearTimeout(window.__tt); window.__tt=setTimeout(function(){ t.className='' },2000) }
+function sheet(html){ document.getElementById('sheetBody').innerHTML='<div class="bar"></div>'+html; document.getElementById('sheetWrap').className='on' }
+function closeSheet(){ document.getElementById('sheetWrap').className='' }
+function pill(txt,cls){ return '<span class="pill '+cls+'">'+txt+'</span>' }
+
+/* ================== الشاشات ================== */
+var tab='home', vSearch='';
+function setTab(t){ tab=t; var bs=document.querySelectorAll('nav.tabs button'); for(var i=0;i<bs.length;i++) bs[i].classList.toggle('on',bs[i].getAttribute('data-t')===t); render(); window.scrollTo(0,0) }
+function render(){
+  var v=document.getElementById('view'); if(!v) return;
+  document.getElementById('shopName').textContent=db.shop||'فاتورتي';
+  document.getElementById('topSub').textContent=db.invoices.length+' فاتورة';
+  if(tab==='home') v.innerHTML=vHome();
+  else if(tab==='invoices') v.innerHTML=vInvoices();
+  else if(tab==='report') v.innerHTML=vReport();
+  else v.innerHTML=vSettings();
+}
+function statCard(label,val,cls){ return '<div class="stat"><b class="'+(cls||'')+'">'+val+'</b><span>'+label+'</span></div>' }
+
+function vHome(){
+  var r=monthRange(), list=invInRange(r), h='';
+  h+='<div class="card"><div class="grid3">'
+   + statCard('فواتير الشهر', sh(list.length), 'blue')
+   + statCard('مبيعات الشهر', money(sumBase(list)), '')
+   + statCard('ضريبة الشهر', money(sumVat(list)), '')
+   + '</div></div>';
+  h+='<button class="btn acc" style="margin:12px 0;width:100%" onclick="invoiceForm()">+ فاتورة جديدة</button>';
+  var recent=sortedInvoices().slice(0,5);
+  h+='<div class="card"><div class="row between"><b>آخر الفواتير</b><span class="muted">'+db.invoices.length+'</span></div>';
+  if(!recent.length) h+='<p class="muted">مفيش فواتير لسه. اضغط «فاتورة جديدة».</p>';
+  recent.forEach(function(v){
+    h+='<div class="job" onclick="invoiceSheet(\''+v.id+'\')"><div class="row between"><span class="nm" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(v.no)+' · '+esc(v.buyer||'عميل نقدي')+'</span><span style="white-space:nowrap;font-size:15px">'+money2(invTotal(v))+'</span></div>'
+     + '<div class="muted" style="margin-top:4px">'+fmtShort(v.at)+' · ضريبة '+money2(invVat(v))+'</div></div>';
+  });
+  h+='</div>';
+  return h;
+}
+
+function vInvoices(){
+  var q=vSearch.trim(), list=sortedInvoices();
+  if(q) list=list.filter(function(v){ return (v.no||'').indexOf(q)>=0 || (v.buyer||'').indexOf(q)>=0 });
+  var h='<input class="search" id="vSearch" placeholder="دور برقم الفاتورة أو اسم العميل" value="'+esc(vSearch)+'" oninput="vSearch=this.value;render();var e=document.getElementById(\'vSearch\');if(e){e.focus();e.setSelectionRange(e.value.length,e.value.length)}">';
+  h+='<button class="btn acc" style="margin:8px 0;width:100%" onclick="invoiceForm()">+ فاتورة جديدة</button>';
+  if(!list.length) h+='<div class="card"><p class="muted">مفيش فواتير.</p></div>';
+  list.forEach(function(v){
+    h+='<div class="card" style="margin-bottom:10px" onclick="invoiceSheet(\''+v.id+'\')">'
+     + '<div class="row between"><b>'+esc(v.no)+'</b><span>'+money2(invTotal(v))+'</span></div>'
+     + '<div class="row between" style="margin-top:4px"><span class="muted">'+esc(v.buyer||'عميل نقدي')+'</span><span class="muted">'+fmtShort(v.at)+'</span></div>'
+     + '</div>';
+  });
+  return h;
+}
+
+function invoiceSheet(id){
+  var v=find(id); if(!v) return;
+  var h='<div class="row between"><b style="font-size:19px">'+esc(v.no)+'</b><span class="muted">'+fmtShort(v.at)+'</span></div>';
+  h+='<div class="muted" style="margin-top:4px">'+esc(v.buyer||'عميل نقدي')+(v.buyerTax?' · '+esc(v.buyerTax):'')+'</div>';
+  h+='<div class="card" style="margin:12px 0">';
+  (v.lines||[]).forEach(function(l){
+    h+='<div class="row between" style="padding:6px 0;border-bottom:1px solid #eef2f7"><span>'+esc(l.desc)+'</span><span class="muted">'+num(l.qty)+' × '+money(l.price)+'</span><span>'+money(lineTotal(l))+'</span></div>';
+  });
+  h+='<div class="row between" style="margin-top:10px"><span class="muted">الإجمالي قبل الضريبة</span><span>'+money2(invBase(v))+'</span></div>';
+  if(invDisc(v)>0) h+='<div class="row between" style="margin-top:2px"><span class="muted">خصم</span><span>'+money2(invDisc(v))+'</span></div>';
+  h+='<div class="row between" style="margin-top:2px"><span class="muted">ضريبة '+sh(num(v.vatRate)*100)+'٪</span><span>'+money2(invVat(v))+'</span></div>';
+  h+='<div class="row between" style="margin-top:6px"><b>الإجمالي</b><b>'+money2(invTotal(v))+'</b></div></div>';
+  h+='<div class="row" style="gap:8px;margin-bottom:8px"><button class="btn acc grow" onclick="printInvoice(\''+v.id+'\')">طباعة</button>'
+   + '<button class="btn sec grow" onclick="shareInvoice(\''+v.id+'\')">واتساب</button></div>';
+  h+='<div class="row" style="gap:8px"><button class="btn ghost grow" onclick="invoiceForm(\''+v.id+'\')">تعديل</button>'
+   + '<button class="btn warn grow" onclick="delInvoice(\''+v.id+'\')">مسح</button></div>';
+  sheet(h);
+}
+
+function invoiceForm(id){
+  var v=id?find(id):null;
+  var lines=v?(v.lines||[]):[{desc:'',qty:1,price:0,cost:0}];
+  var h='<b style="font-size:18px">'+(v?('تعديل '+esc(v.no)):'فاتورة جديدة')+'</b>'
+   + '<div class="field" style="margin-top:12px"><label>اسم العميل</label><input id="fBuyer" value="'+esc(v?v.buyer:'')+'" placeholder="عميل نقدي"></div>'
+   + '<div class="field"><label>الرقم الضريبي للعميل (اختياري)</label><input id="fBuyerTax" inputmode="numeric" value="'+esc(v?v.buyerTax:'')+'"></div>'
+   + '<div class="field"><label>البنود</label><div id="linesBox"></div><button class="btn sec sm" onclick="addLine()">+ بند</button></div>'
+   + '<div class="field"><label>خصم (ج.م)</label><input id="fDisc" inputmode="decimal" value="'+(v?num(v.disc):0)+'"></div>'
+   + '<div class="field"><label>نسبة الضريبة ٪</label><input id="fVat" inputmode="decimal" value="'+(v?sh(num(v.vatRate)*100):14)+'"></div>'
+   + '<button class="btn acc" style="margin-top:12px" onclick="saveInvoice(\''+(id||'')+'\')">حفظ الفاتورة</button>';
+  sheet(h);
+  window.__lines=lines.map(function(l){ return {desc:l.desc,qty:l.qty,price:l.price,cost:l.cost} });
+  drawLines();
+}
+function drawLines(){
+  var box=document.getElementById('linesBox'); if(!box) return;
+  var h='';
+  (window.__lines||[]).forEach(function(l,i){
+    h+='<div style="border:1px solid #e3e9f0;border-radius:10px;padding:8px;margin-bottom:8px">'
+     + '<input data-ln="desc" data-i="'+i+'" placeholder="وصف البند" value="'+esc(l.desc)+'" style="width:100%;border:0;border-bottom:1px solid #eef2f7;padding:6px 0;font:inherit;background:transparent">'
+     + '<div class="row" style="gap:6px;margin-top:6px">'
+     + '<input data-ln="qty" data-i="'+i+'" inputmode="decimal" value="'+l.qty+'" placeholder="كمية" style="width:33%;text-align:center;font:inherit;padding:6px;border:1px solid #e3e9f0;border-radius:8px">'
+     + '<input data-ln="price" data-i="'+i+'" inputmode="decimal" value="'+l.price+'" placeholder="سعر" style="width:33%;text-align:center;font:inherit;padding:6px;border:1px solid #e3e9f0;border-radius:8px">'
+     + '<input data-ln="cost" data-i="'+i+'" inputmode="decimal" value="'+(l.cost||0)+'" placeholder="تكلفة" style="width:33%;text-align:center;font:inherit;padding:6px;border:1px solid #e3e9f0;border-radius:8px">'
+     + '</div>'
+     + '<div class="row between" style="margin-top:6px"><span class="muted">الإجمالي '+money(lineTotal(l))+'</span><button class="btn warn sm" onclick="rmLine('+i+')">مسح البند</button></div>'
+     + '</div>';
+  });
+  box.innerHTML=h;
+}
+function readLines(){
+  var ins=document.querySelectorAll('[data-ln]');
+  for(var x=0;x<ins.length;x++){
+    var i=parseInt(ins[x].getAttribute('data-i'),10), f=ins[x].getAttribute('data-ln');
+    if(!window.__lines[i]) continue;
+    window.__lines[i][f]=(f==='desc')?ins[x].value:num(ins[x].value);
+  }
+  return window.__lines;
+}
+function addLine(){ readLines(); window.__lines.push({desc:'',qty:1,price:0,cost:0}); drawLines() }
+function rmLine(i){ readLines(); window.__lines.splice(i,1); if(!window.__lines.length) window.__lines.push({desc:'',qty:1,price:0,cost:0}); drawLines() }
+function saveInvoice(id){
+  var lines=readLines().filter(function(l){ return String(l.desc||'').trim()!=='' });
+  if(!lines.length){ toast('اكتب بند واحد على الأقل'); return }
+  var v=id?find(id):null;
+  if(!v){
+    if(!full() && db.invoices.length>=FREE_LIMIT){ closeSheet(); openActivate(); return }
+    v={id:uid(),no:nextNo(),at:Date.now(),lines:[]};
+    db.invoices.push(v); db.counter=(db.counter||1)+1;
+  }
+  v.buyer=(document.getElementById('fBuyer').value||'').trim();
+  v.buyerTax=(document.getElementById('fBuyerTax').value||'').trim();
+  v.disc=num(document.getElementById('fDisc').value);
+  v.vatRate=Math.max(0,num(document.getElementById('fVat').value))/100;
+  v.lines=lines;
+  save(); closeSheet(); render(); toast('الفاتورة اتحفظت');
+}
+function delInvoice(id){
+  var v=find(id); if(!v) return;
+  sheet('<b>تمسح '+esc(v.no)+'؟</b><p class="muted">الفاتورة هتتشال من السجل.</p>'
+   + '<div class="row" style="gap:8px"><button class="btn warn grow" onclick="doDelInvoice(\''+id+'\')">امسح</button><button class="btn sec" onclick="closeSheet()">إلغاء</button></div>');
+}
+function doDelInvoice(id){ db.invoices=db.invoices.filter(function(v){ return v.id!==id }); save(); closeSheet(); render(); toast('اتمسحت') }
+
+function invoiceText(v){
+  var t='فاتورة '+(v.no||'')+'\n';
+  if(db.shop) t+=db.shop+'\n';
+  if(db.taxId) t+='الرقم الضريبي: '+db.taxId+'\n';
+  t+='التاريخ: '+fmtShort(v.at)+'\n';
+  t+='العميل: '+(v.buyer||'عميل نقدي')+'\n';
+  t+='---\n';
+  (v.lines||[]).forEach(function(l){ t+='• '+l.desc+' — '+num(l.qty)+' × '+money(l.price)+' = '+money(lineTotal(l))+'\n' });
+  t+='---\n';
+  t+='قبل الضريبة: '+money2(invBase(v))+'\n';
+  t+='الضريبة: '+money2(invVat(v))+'\n';
+  t+='الإجمالي: '+money2(invTotal(v))+'\n';
+  return t;
+}
+function shareInvoice(id){
+  var v=find(id); if(!v) return;
+  var ph=(db.phone||'').replace(/[^0-9]/g,'');
+  window.open('https://wa.me/'+(ph?'20'+ph.replace(/^0/,'')+'?text=':'?text=')+encodeURIComponent(invoiceText(v)),'_blank');
+}
+function printInvoice(id){
+  var v=find(id); if(!v) return;
+  var rows=(v.lines||[]).map(function(l){
+    return '<tr><td>'+esc(l.desc)+'</td><td style="text-align:center">'+num(l.qty)+'</td><td>'+money2(l.price)+'</td><td>'+money2(lineTotal(l))+'</td></tr>';
+  }).join('');
+  var h='<div style="direction:rtl;font-family:Tahoma,Arial,sans-serif;padding:18px;color:#111">'
+   + '<div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #6b2f13;padding-bottom:10px">'
+   + '<div><div style="font-size:20px;font-weight:bold">'+(esc(db.shop)||'فاتورة')+'</div>'
+   + (db.addr?'<div style="font-size:12px">'+esc(db.addr)+'</div>':'')
+   + (db.taxId?'<div style="font-size:12px">الرقم الضريبي: '+esc(db.taxId)+'</div>':'')
+   + (db.phone?'<div style="font-size:12px">ت: '+esc(db.phone)+'</div>':'')+'</div>'
+   + '<div style="text-align:left"><div style="font-size:16px;font-weight:bold">فاتورة ضريبية مبسطة</div>'
+   + '<div style="font-size:13px">رقم: '+esc(v.no)+'</div><div style="font-size:13px">التاريخ: '+fmtShort(v.at)+'</div></div></div>'
+   + '<div style="margin:12px 0;font-size:14px"><b>العميل:</b> '+esc(v.buyer||'عميل نقدي')+(v.buyerTax?(' — الرقم الضريبي: '+esc(v.buyerTax)):'')+'</div>'
+   + '<table style="width:100%;border-collapse:collapse;font-size:13px">'
+   + '<tr style="background:#f3ece7"><th style="text-align:right;padding:6px;border:1px solid #ddd">البند</th><th style="padding:6px;border:1px solid #ddd">الكمية</th><th style="padding:6px;border:1px solid #ddd">السعر</th><th style="padding:6px;border:1px solid #ddd">الإجمالي</th></tr>'
+   + rows + '</table>'
+   + '<div style="margin-top:12px;font-size:14px;text-align:left">'
+   + '<div>الإجمالي قبل الضريبة: <b>'+money2(invBase(v))+'</b></div>'
+   + (invDisc(v)>0?('<div>الخصم: <b>'+money2(invDisc(v))+'</b></div>'):'')
+   + '<div>ضريبة القيمة المضافة '+sh(num(v.vatRate)*100)+'٪: <b>'+money2(invVat(v))+'</b></div>'
+   + '<div style="font-size:17px;margin-top:6px">الإجمالي: <b>'+money2(invTotal(v))+'</b></div></div>'
+   + '<div style="margin-top:18px;font-size:11px;color:#555;border-top:1px dashed #999;padding-top:8px">فاتورة ضريبية مبسطة وفق قانون ضريبة القيمة المضافة.</div></div>';
+  var pa=document.getElementById('printArea'); if(pa) pa.innerHTML=h;
+  closeSheet(); setTimeout(function(){ window.print() },150);
+}
+
+function vReport(){
+  var r=monthRange(), list=invInRange(r), h='';
+  var d=new Date();
+  h+='<div class="card"><div class="row between"><b>ضريبة '+MONTHS[d.getMonth()]+' '+d.getFullYear()+'</b></div>'
+   + '<div class="grid3" style="margin-top:10px">'
+   + statCard('المبيعات قبل الضريبة', money(sumBase(list)), 'blue')
+   + statCard('الضريبة المستحقة', money(sumVat(list)), '')
+   + statCard('عدد الفواتير', sh(list.length), '')
+   + '</div></div>';
+  h+='<div class="card"><div class="row between"><span class="muted">إجمالي الفواتير بالضريبة</span><span>'+money(sumTotal(list))+'</span></div>'
+   + '<div class="row between" style="margin-top:6px"><span class="muted">إجمالي الفواتير من الأول</span><span>'+money(sumTotal(db.invoices))+'</span></div></div>';
+  if(!full()){
+    h+='<div class="card"><b>تفاصيل الشهر في النسخة الكاملة</b><p class="muted">المجاني بيوريك الإجماليات. الكاملة بتوريك كل فاتورة بالضريبة والمكسب.</p><button class="btn acc" onclick="openActivate()">افتح النسخة الكاملة</button></div>';
+  } else {
+    h+='<div class="card"><b>فواتير الشهر</b>';
+    if(!list.length) h+='<p class="muted">مفيش فواتير الشهر ده.</p>';
+    list.forEach(function(v){
+      h+='<div class="row between" style="padding:6px 0;border-bottom:1px solid #eef2f7"><span>'+esc(v.no)+'</span><span class="muted">'+esc(v.buyer||'نقدي')+'</span><span>'+money2(invVat(v))+'</span></div>';
+    });
+    h+='</div>';
+  }
+  return h;
+}
+
+function vSettings(){
+  var h='<div class="card"><b>بيانات المحل</b>'
+   + '<div class="field" style="margin-top:8px"><label>اسم المحل</label><input id="sName" value="'+esc(db.shop)+'" placeholder="مثال: محل الأمانة"></div>'
+   + '<div class="field"><label>الرقم الضريبي</label><input id="sTax" inputmode="numeric" value="'+esc(db.taxId)+'"></div>'
+   + '<div class="field"><label>العنوان</label><input id="sAddr" value="'+esc(db.addr)+'"></div>'
+   + '<div class="field"><label>رقم الموبايل</label><input id="sPhone" inputmode="tel" value="'+esc(db.phone)+'"></div>'
+   + '<button class="btn acc" onclick="saveShop()">حفظ البيانات</button></div>';
+  h+='<div class="card"><div class="row between"><b>النسخة</b>'+(full()?pill('كاملة','delivered'):pill('مجانية','ready'))+'</div>';
+  if(full()) h+='<p class="muted">الكود: '+esc((db.lic.code||'').replace(/(\d{4})(\d{4})(\d{4})/,'$1-$2-$3'))+'</p>';
+  else h+='<p class="muted">المجاني: لحد '+FREE_LIMIT+' فاتورة، وتقرير الشهر بالإجماليات بس.</p><button class="btn acc" onclick="openActivate()">عندي كود</button>';
+  h+='</div>';
+  h+='<div class="card"><b>النسخة الاحتياطية</b><button class="btn sec" onclick="exportData()">نزّل نسخة من البيانات</button></div>';
+  h+='<div class="card"><b>مسح كل حاجة</b><button class="btn warn" onclick="wipeAll()">امسح الكل</button></div>';
+  h+='<div class="card"><b>عن البرنامج</b><p class="muted">فاتورتي — فاتورة ضريبية مبسطة. شغال من غير نت، والبيانات على موبايلك.</p></div>';
+  return h;
+}
+function saveShop(){
+  db.shop=(document.getElementById('sName').value||'').trim();
+  db.taxId=(document.getElementById('sTax').value||'').trim();
+  db.addr=(document.getElementById('sAddr').value||'').trim();
+  db.phone=(document.getElementById('sPhone').value||'').trim();
+  save(); render(); toast('اتحفظ');
+}
+function wipeAll(){ sheet('<b>تمسح كل البيانات؟</b><div class="row" style="gap:8px;margin-top:10px"><button class="btn warn grow" onclick="doWipe()">امسح</button><button class="btn sec" onclick="closeSheet()">إلغاء</button></div>') }
+function doWipe(){ var s=db.shop,t=db.taxId,a=db.addr,p=db.phone; db=blank(); db.shop=s; db.taxId=t; db.addr=a; db.phone=p; save(); closeSheet(); setTab('home'); toast('اتمسح كله') }
+function exportData(){
+  var blob=new Blob([JSON.stringify(db,null,1)],{type:'application/json'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='fatoura-backup.json'; a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href) },3000);
+}
+function openActivate(){
+  sheet('<b style="font-size:18px">النسخة الكاملة</b><p class="muted">اكتب كود التفعيل (١٢ رقم).</p>'
+   + '<div class="field"><input id="actCode" inputmode="numeric" placeholder="0000-0000-0000"></div>'
+   + '<button class="btn acc" onclick="doActivate()">فعّل</button>'
+   + '<p class="muted" style="margin-top:12px">مش معاك كود؟ واتساب 01552488196 أو فودافون كاش 01060106203.</p>');
+}
+function doActivate(){
+  var v=document.getElementById('actCode').value;
+  if(!checkCode(v)){ toast('الكود مش صح'); return }
+  db.lic={on:true,code:digitsOnly(v)}; save(); closeSheet(); render(); toast('اتفتحت النسخة الكاملة 🎉');
+}
+var installEvt=null;
+window.addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); installEvt=e });
+function openInstall(){
+  if(installEvt){ installEvt.prompt(); installEvt=null; return }
+  sheet('<b>تثبيت فاتورتي</b><ol class="muted" style="padding-inline-start:18px;line-height:1.9"><li>أندرويد (كروم): النقط التلاتة ← «إضافة إلى الشاشة الرئيسية».</li><li>آيفون (سفاري): المشاركة ← «إضافة إلى الشاشة الرئيسية».</li></ol>');
+}
+load(); render();
+if('serviceWorker' in navigator){ try{ navigator.serviceWorker.register('sw.js') }catch(e){} }
+
+</script>
+</body>
+</html>
